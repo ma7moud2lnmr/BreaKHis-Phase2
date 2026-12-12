@@ -1,0 +1,10 @@
+{
+  "accuracy": 0.75,
+  "macro_f1": 0.6210526315789473,
+  "benign_recall": 0.5,
+  "malignant_recall": 0.8,
+  "malignant_precision": 0.8888888888888888,
+  "roc_auc": 0.6,
+  "average_precision": 0.8987698412698412,
+  "brier": 0.19433600695724781
+}

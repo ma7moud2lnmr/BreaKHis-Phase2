@@ -1,0 +1,8 @@
+{
+  "group_overlap": 0,
+  "patient_proxy_overlap": 0,
+  "byte_hash_overlap": 0,
+  "pixel_hash_overlap": 0,
+  "test_used_for_selection": false,
+  "duplicates_excluded": 125
+}

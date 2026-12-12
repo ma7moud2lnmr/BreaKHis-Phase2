@@ -1,0 +1,26 @@
+artifact_path: file:///content/drive/MyDrive/BreaKHis_Phase2/mlartifacts/models/m-e8de8ee9b2974ed78707298987753cb1/artifacts
+flavors:
+  python_function:
+    artifacts:
+      backbone:
+        path: artifacts/MobileNetV3Small_backbone.keras
+        uri: /content/drive/MyDrive/BreaKHis_Phase2/models/MobileNetV3Small_backbone.keras
+      head:
+        path: artifacts/MobileNetV3Small_selected.joblib
+        uri: /content/drive/MyDrive/BreaKHis_Phase2/models/MobileNetV3Small_selected.joblib
+    cloudpickle_version: 3.1.3
+    code: null
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pyfunc.model
+    python_model: python_model.pkl
+    python_version: 3.13.18
+    streamable: false
+mlflow_version: 3.18.1
+model_id: m-e8de8ee9b2974ed78707298987753cb1
+model_size_bytes: 4341489
+model_uuid: m-e8de8ee9b2974ed78707298987753cb1
+prompts: null
+run_id: 667ef61ee5084a42b2c262647f76b658
+utc_time_created: '2026-12-12 18:03:47.125520'

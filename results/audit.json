@@ -1,0 +1,50 @@
+{
+  "archive_images": 7909,
+  "decoded_images": 7909,
+  "missing_metadata": 0,
+  "byte_duplicate_copies": 0,
+  "pixel_duplicate_copies": 125,
+  "corrupt_images": 0,
+  "filename_slide_ids": 81,
+  "conservative_patient_groups": 70,
+  "connected_split_groups": 70,
+  "class_counts": {
+    "Malignant": 5429,
+    "Benign": 2480
+  },
+  "split_images": {
+    "test": 1182,
+    "train": 5544,
+    "validation": 1058
+  },
+  "split_groups": {
+    "test": 12,
+    "train": 45,
+    "validation": 13
+  },
+  "image_dimensions": {
+    "(700, 456, 'RGB')": 74,
+    "(700, 460, 'RGB')": 7835
+  },
+  "ignored_archive_files": [
+    "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/README.txt",
+    "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/benign/README_B.txt",
+    "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/benign/adenosis.stat.txt",
+    "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/benign/fibroadenoma.stat.txt",
+    "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/benign/phyllodes_tumor.stat.txt",
+    "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/benign/process_db_stat.py",
+    "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/benign/tubular_adenoma.stat.txt",
+    "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/count_files.sh",
+    "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/ductal_carcinoma.stat.txt",
+    "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/ductal_carcinoma.stat.txt.SOB",
+    "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/lobular_carcinoma.stat.txt",
+    "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/mucinous_carcinoma.stat.txt",
+    "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/papillary_carcinoma.stat.txt",
+    "BreaKHis_v1/BreaKHis_v1/histology_slides/breast/malignant/process_db_stat.py",
+    "Folds.csv"
+  ],
+  "seed": 42,
+  "image_size": 128,
+  "split_protocol": "First fold of seeded 5-fold SGKF for test; first fold of 4-fold SGKF on development for validation. Approx. 60/20/20 images; groups take precedence.",
+  "group_limit": "Numeric slide prefix is a conservative patient proxy, not independently verified patient metadata."
+}

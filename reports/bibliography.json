@@ -1,0 +1,2362 @@
+{
+  "10.1186/s12880-023-00964-0": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "date-time": "2026-12-05T12:30:50Z",
+      "timestamp": 1796473850675,
+      "version": "4.11.3"
+    },
+    "reference-count": 41,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              1,
+              30
+            ]
+          ],
+          "date-time": "2023-01-30T00:00:00Z",
+          "timestamp": 1675036800000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2023,
+              1,
+              30
+            ]
+          ],
+          "date-time": "2023-01-30T00:00:00Z",
+          "timestamp": 1675036800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      }
+    ],
+    "funder": [
+      {
+        "name": "3BIGS Research Fund",
+        "award": [
+          "3BIGS-R-20210005"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "3BIGS-R-20210005"
+            ]
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "link.springer.com"
+      ],
+      "crossmark-restriction": false
+    },
+    "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:sec>\n                    <jats:title>Background</jats:title>\n                    <jats:p>Grading of cancer histopathology slides requires more pathologists and expert clinicians as well as it is time consuming to look manually into whole-slide images. Hence, an automated classification of histopathological breast cancer sub-type is useful for clinical diagnosis and therapeutic responses. Recent deep learning methods for medical image analysis suggest the utility of automated radiologic imaging classification for relating disease characteristics or diagnosis and patient stratification.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Methods</jats:title>\n                    <jats:p>To develop a hybrid model using the convolutional neural network (CNN) and the long short-term memory recurrent neural network (LSTM RNN) to classify four benign and four\u00a0malignant breast cancer subtypes. The proposed CNN-LSTM leveraging on ImageNet uses a transfer learning approach in classifying and predicting four subtypes\u00a0of each. The proposed model was evaluated on the BreakHis dataset comprises 2480 benign and 5429 malignant cancer images acquired at magnifications of 40\u00d7, 100\u00d7, 200\u00d7 and 400\u00d7.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Results</jats:title>\n                    <jats:p>The proposed hybrid CNN-LSTM model was compared with the existing CNN models used for breast histopathological image classification such as VGG-16, ResNet50, and Inception models. All the models were built using three different optimizers such as adaptive moment estimator (Adam), root mean square propagation (RMSProp), and stochastic gradient descent (SGD) optimizers by varying numbers of epochs. From the results, we noticed that the Adam optimizer was the best optimizer with maximum accuracy and minimum model loss for both the training and validation sets. The proposed hybrid CNN-LSTM model showed the highest overall accuracy of 99% for binary classification of benign and malignant cancer, and, whereas, 92.5% for multi-class classifier of benign and malignant cancer subtypes, respectively.</jats:p>\n                  </jats:sec>\n                  <jats:sec>\n                    <jats:title>Conclusion</jats:title>\n                    <jats:p>To conclude, the proposed transfer learning approach outperformed the state-of-the-art machine and deep learning models in classifying benign and malignant cancer subtypes. The proposed method is feasible in classification of other cancers as well as diseases.</jats:p>\n                  </jats:sec>",
+    "DOI": "10.1186/s12880-023-00964-0",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2023,
+          1,
+          30
+        ]
+      ],
+      "date-time": "2023-01-30T06:03:11Z",
+      "timestamp": 1675058591000
+    },
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 199,
+    "title": "Classification of benign and malignant subtypes of breast cancer histopathology imaging using hybrid CNN-LSTM based transfer learning",
+    "prefix": "10.1186",
+    "volume": "23",
+    "author": [
+      {
+        "given": "Mahati Munikoti",
+        "family": "Srikantamurthy",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "V. P. Subramanyam",
+        "family": "Rallabandi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Dawood Babu",
+        "family": "Dudekula",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sathishkumar",
+        "family": "Natarajan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Junhyung",
+        "family": "Park",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "297",
+    "published-online": {
+      "date-parts": [
+        [
+          2023,
+          1,
+          30
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "964_CR1",
+        "doi-asserted-by": "publisher",
+        "first-page": "209",
+        "DOI": "10.3322/caac.21660",
+        "volume": "71",
+        "author": "H Sung",
+        "year": "2021",
+        "unstructured": "Sung H, et al. Global Cancer Statistics 2020: GLOBOCAN estimates of incidence and mortality worldwide for 36 cancers in 186 countries. CA Cancer J Clin. 2021;71:209\u201349.",
+        "journal-title": "CA Cancer J Clin"
+      },
+      {
+        "key": "964_CR2",
+        "unstructured": "Simonyan K, Zisserman A. Very deep convolutional networks for large-scale image recognition.arXiv reprint. 2015."
+      },
+      {
+        "key": "964_CR3",
+        "unstructured": "Krizhevsky A, Sutskever I, Hinton GE. ImageNet classification with deep convolutional neural networks. In: Burges CJC, Bottou L, Welling M, Ghahramani A, Weinberger KQ, editors. In: Proceedings of the 26th Neural Information Processing Systems (NIPS\u2019 12). Lake Tahoe, Nevada; 2013"
+      },
+      {
+        "key": "964_CR4",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Huang G, Liu Z, Maaten L, Weinberger KQ. Densely connected convolutional network. arXiv:1608.06993. 2018.",
+        "DOI": "10.1109/CVPR.2017.243"
+      },
+      {
+        "key": "964_CR5",
+        "doi-asserted-by": "publisher",
+        "first-page": "1218",
+        "DOI": "10.1007/s10278-020-00357-7",
+        "volume": "33",
+        "author": "H Zhang",
+        "year": "2020",
+        "unstructured": "Zhang H, Han L, Chen K, et al. Diagnostic efficiency of the breast ultrasound computer-aided prediction model based on convolutional neural network in breast cancer. J Digit Imaging. 2020;33:1218\u201323.",
+        "journal-title": "J Digit Imaging"
+      },
+      {
+        "key": "964_CR6",
+        "doi-asserted-by": "publisher",
+        "first-page": "e0177544",
+        "DOI": "10.1371/journal.pone.0177544",
+        "volume": "12",
+        "author": "T Ara\u00fajo",
+        "year": "2017",
+        "unstructured": "Ara\u00fajo T, Aresta G, et al. Classification of breast cancer histology images using convolutional neural networks. PLoS ONE. 2017;12:e0177544.",
+        "journal-title": "PLoS ONE"
+      },
+      {
+        "key": "964_CR7",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Nahid AA, Mehrabi MA, Kong Y. Histopathological breast cancer image classification by deep neural network techniques guided by local clustering. Biomed Res Int. 2018;2018:2362108.",
+        "DOI": "10.1155/2018/2362108"
+      },
+      {
+        "key": "964_CR8",
+        "doi-asserted-by": "publisher",
+        "first-page": "248",
+        "DOI": "10.1016/j.cmpb.2015.12.014",
+        "volume": "127",
+        "author": "J Arevalo",
+        "year": "2016",
+        "unstructured": "Arevalo J, Gonza\u00b4lez FA, Ramos-Polla\u00b4n R, Oliveira JL, Lopez MAG. Representation learning for mammography mass lesion classification with convolutional neural networks. Comput Methods Programs Biomed. 2016;127:248\u201357.",
+        "journal-title": "Comput Methods Programs Biomed"
+      },
+      {
+        "key": "964_CR9",
+        "doi-asserted-by": "publisher",
+        "first-page": "034501",
+        "DOI": "10.1117/1.JMI.3.3.034501",
+        "volume": "3",
+        "author": "BQ Huynh",
+        "year": "2016",
+        "unstructured": "Huynh BQ, Li H, Giger ML. Digital mammographic tumor classification using transfer learning from deep convolutional neural networks. J Med Imaging. 2016;3:034501.",
+        "journal-title": "J Med Imaging"
+      },
+      {
+        "key": "964_CR10",
+        "doi-asserted-by": "publisher",
+        "first-page": "104407",
+        "DOI": "10.1016/j.compbiomed.2021.104407",
+        "volume": "133",
+        "author": "E Ye\u015fim",
+        "year": "2021",
+        "unstructured": "Ye\u015fim E, Muhammed Y, Ahmet C. Convolutional neural networks based classification of breast ultrasonography images by hybrid method with respect to benign, malignant, and normal using mRMR. Comput Biol Med. 2021;133:104407.",
+        "journal-title": "Comput Biol Med"
+      },
+      {
+        "key": "964_CR11",
+        "doi-asserted-by": "publisher",
+        "first-page": "14",
+        "DOI": "10.1016/j.patcog.2017.05.010",
+        "volume": "71",
+        "author": "Y Zheng",
+        "year": "2017",
+        "unstructured": "Zheng Y, et al. Feature extraction from histopathological images based on nucleus-guided convolutional neural network for breast lesion classification. Pattern Recogn. 2017;71:14\u201325.",
+        "journal-title": "Pattern Recogn"
+      },
+      {
+        "key": "964_CR12",
+        "doi-asserted-by": "publisher",
+        "first-page": "35",
+        "DOI": "10.1016/j.media.2018.07.004",
+        "volume": "49",
+        "author": "YR Van Eycke",
+        "year": "2018",
+        "unstructured": "Van Eycke YR, et al. Segmentation of glandular epithelium in colorectal tumours to automatically compartmentalise IHC biomarker quantification: a deep learning approach. Med Image Anal. 2018;49:35\u201345.",
+        "journal-title": "Med Image Anal"
+      },
+      {
+        "key": "964_CR13",
+        "doi-asserted-by": "publisher",
+        "first-page": "103",
+        "DOI": "10.1016/j.eswa.2018.09.049",
+        "volume": "117",
+        "author": "PJ Sudharshan",
+        "year": "2019",
+        "unstructured": "Sudharshan PJ, et al. Multiple instance learning for histopathological breast cancer image classification. Expert Syst Appl. 2019;117:103\u201311.",
+        "journal-title": "Expert Syst Appl"
+      },
+      {
+        "key": "964_CR14",
+        "doi-asserted-by": "publisher",
+        "first-page": "214",
+        "DOI": "10.1016/j.neucom.2016.01.034",
+        "volume": "191",
+        "author": "J Xu",
+        "year": "2016",
+        "unstructured": "Xu J, Luo X, Wang G, Gilmore H, Madabhushi A. A deep convolutional neural network for segmenting and classifying epithelial and stromal regions in histopathological images. Neurocomput. 2016;191:214\u201323.",
+        "journal-title": "Neurocomput"
+      },
+      {
+        "key": "964_CR15",
+        "doi-asserted-by": "publisher",
+        "first-page": "306",
+        "DOI": "10.1016/j.media.2015.10.005",
+        "volume": "26",
+        "author": "X Zhang",
+        "year": "2015",
+        "unstructured": "Zhang X, et al. High-throughput histopathological image analysis via robust cell segmentation and hashing. Med Image Anal. 2015;26:306\u201315.",
+        "journal-title": "Med Image Anal"
+      },
+      {
+        "key": "964_CR16",
+        "doi-asserted-by": "publisher",
+        "first-page": "2043",
+        "DOI": "10.1016/j.patcog.2010.01.005",
+        "volume": "43",
+        "author": "OS Al-Kadi",
+        "year": "2010",
+        "unstructured": "Al-Kadi OS. Texture measures combination for improved meningioma classification of histopathological images. Pattern Recogn. 2010;43:2043\u201353.",
+        "journal-title": "Pattern Recogn"
+      },
+      {
+        "key": "964_CR17",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Szegedy C, Vanhoucke V, Ioffe, Shlens J, Wojna Z. Rethinking the Inception Architecture for Computer Vision. arXiv 2015; reprint arXiv:1512.00567.",
+        "DOI": "10.1109/CVPR.2016.308"
+      },
+      {
+        "key": "964_CR18",
+        "unstructured": "Barret Z, Vasudevan V, Shlens J, Quoc VL. Learning transferable architectures for scalable image recognition. arXiv 2017; preprint arXiv:1707.07012."
+      },
+      {
+        "key": "964_CR19",
+        "doi-asserted-by": "publisher",
+        "first-page": "1455",
+        "DOI": "10.1109/TBME.2015.2496264",
+        "volume": "63",
+        "author": "FA Spanhol",
+        "year": "2016",
+        "unstructured": "Spanhol FA, Oliveira LS, Petitjean C, Heutte L. A dataset for breast cancer histopathological image classification. IEEE Trans Biomed Eng. 2016;63:1455\u201362.",
+        "journal-title": "IEEE Trans Biomed Eng"
+      },
+      {
+        "key": "964_CR20",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Gupta V, Bhavsar A. Sequential modeling of deep features for breast cancer histopathological image classification. In: Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition Workshops, IEEE 2018. p.\u00a02254\u20132261.",
+        "DOI": "10.1109/CVPRW.2018.00302"
+      },
+      {
+        "key": "964_CR21",
+        "doi-asserted-by": "publisher",
+        "first-page": "19",
+        "DOI": "10.3390/info9010019",
+        "volume": "9",
+        "author": "AA Nahid",
+        "year": "2018",
+        "unstructured": "Nahid AA, Kong Y. Histopathological breast-image classification using local and frequency domains by convolutional neural network. Information. 2018;9:19.",
+        "journal-title": "Information"
+      },
+      {
+        "key": "964_CR22",
+        "unstructured": "Wei B, Han Z, He X, Yin Y. Deep learning model-based breast cancer histopathological image classification. In: Proc IEEE 2nd International Conference on Cloud Computing and Big Data Analysis (ICCCBDA), IEEE 2017. pp.\u00a0348\u2013353."
+      },
+      {
+        "key": "964_CR23",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Das K, Karri SPK, Roy AG, Chatterjee J, Sheet D. Classifying histopathology whole-slides using fusion of decisions from deep convolutional network on a collection of random multi-views at multi-magnification. In: Proc IEEE 14th International Symposium on Biomedical Imaging (ISBI 2017), IEEE, 2017. pp.\u00a01024\u20131027.",
+        "DOI": "10.1109/ISBI.2017.7950690"
+      },
+      {
+        "key": "964_CR24",
+        "doi-asserted-by": "publisher",
+        "first-page": "4172",
+        "DOI": "10.1038/s41598-017-04075-z",
+        "volume": "7",
+        "author": "Z Han",
+        "year": "2017",
+        "unstructured": "Han Z, Wei B, Zheng Y, Yin Y, Li K, Li S. Breast cancer multi-classification from histopathological images with structured deep learning model. Sci Rep. 2017;7:4172.",
+        "journal-title": "Sci Rep"
+      },
+      {
+        "key": "964_CR25",
+        "doi-asserted-by": "publisher",
+        "first-page": "14",
+        "DOI": "10.1016/j.artmed.2018.04.005",
+        "volume": "88",
+        "author": "Z Gandomkar",
+        "year": "2018",
+        "unstructured": "Gandomkar Z, Brennan PC, Mello-Thomas C. MuDeRN: multicategory classification of breast histopathological image using deep residual networks. Artif Intell Med. 2018;88:14\u201324.",
+        "journal-title": "Artif Intell Med"
+      },
+      {
+        "key": "964_CR26",
+        "doi-asserted-by": "publisher",
+        "first-page": "24680",
+        "DOI": "10.1109/ACCESS.2018.2831280",
+        "volume": "6",
+        "author": "D Bardou",
+        "year": "2018",
+        "unstructured": "Bardou D, Zhang K, Ahmad SM. Classification of breast cancer based on histology images using convolutional neural networks. IEEE Access. 2018;6:24680\u201393.",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "key": "964_CR27",
+        "first-page": "152",
+        "volume": "18",
+        "author": "MA Nawaz",
+        "year": "2018",
+        "unstructured": "Nawaz MA, Sewissy AA, Soliman THA. Automated classification of breast cancer histology images using deep learning based convolutional neural networks. Inter J Comput Sci Netw Secur. 2018;18:152\u201360.",
+        "journal-title": "Inter J Comput Sci Netw Secur"
+      },
+      {
+        "key": "964_CR28",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Rakhlin A, Shvets A, Iglovikov V, Kalinin AA. Deep convolutional neural networks for breast cancer histology image analysis. arXiv:1802.00752v2, 2018.",
+        "DOI": "10.1101/259911"
+      },
+      {
+        "key": "964_CR29",
+        "doi-asserted-by": "publisher",
+        "first-page": "299",
+        "DOI": "10.1016/j.compeleceng.2019.04.012",
+        "volume": "76",
+        "author": "S \u00d6zt\u00fcrk",
+        "year": "2019",
+        "unstructured": "\u00d6zt\u00fcrk S, Akdemir B. HIC-net: a deep convolutional neural network model for classification of histopathological breast images. Comput Elect Eng. 2019;76:299\u2013310.",
+        "journal-title": "Comput Elect Eng"
+      },
+      {
+        "key": "964_CR30",
+        "first-page": "618",
+        "volume": "10",
+        "author": "AD Walid",
+        "year": "2019",
+        "unstructured": "Walid AD, Gomaa M, Khaled H, Fahmy A. Deep learning approaches for data augmentation and classification of breast masses using ultrasound images. Int J Adv Comput Sci Appl. 2019;10:618\u201327.",
+        "journal-title": "Int J Adv Comput Sci Appl"
+      },
+      {
+        "key": "964_CR31",
+        "doi-asserted-by": "publisher",
+        "first-page": "113387",
+        "DOI": "10.1016/j.eswa.2020.113387",
+        "volume": "151",
+        "author": "BM Priego-Torres",
+        "year": "2020",
+        "unstructured": "Priego-Torres BM, Sanchez-Morillo D, Fernandez-Granero MA, Garcia-Rojo M. Automatic segmentation of whole-slide H&E stained breast histopathology images using a deep convolutional neural network architecture. Expert Syst Appl. 2020;151:113387.",
+        "journal-title": "Expert Syst Appl"
+      },
+      {
+        "key": "964_CR32",
+        "doi-asserted-by": "publisher",
+        "first-page": "11579",
+        "DOI": "10.1038/s41598-021-90444-8",
+        "volume": "11",
+        "author": "M Khened",
+        "year": "2021",
+        "unstructured": "Khened M, Kori A, Rajkumar H, Krishnamurthi G, Srinivasan B. A generalized deep learning framework for whole-slide image segmentation and analysis. Sci Rep. 2021;11:11579.",
+        "journal-title": "Sci Rep"
+      },
+      {
+        "key": "964_CR33",
+        "doi-asserted-by": "publisher",
+        "first-page": "9",
+        "DOI": "10.1016/j.ejmp.2021.02.006",
+        "volume": "83",
+        "author": "I Castiglioni",
+        "year": "2021",
+        "unstructured": "Castiglioni I, Rundo L, Codari M, et al. AI applications to medical images: from machine learning to deep learning. Phys Med. 2021;83:9\u201324.",
+        "journal-title": "Phys Med"
+      },
+      {
+        "key": "964_CR34",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Howard FM, Dolezal J, Kochanny S et al. The impact of digital histopathology batch effect on deep learning model accuracy and bias. bioRxiv 2020.",
+        "DOI": "10.1101/2020.12.03.410845"
+      },
+      {
+        "key": "964_CR35",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Tellez D, Litjens G, B\u00e1ndi P, Bulten W, Bokhorst JM, Ciompi F, van der Laak J. Quantifying the effects of data augmentation and stain color normalization in convolutional neural networks for computational pathology. Med Image Anal. 2019;58:101544",
+        "DOI": "10.1016/j.media.2019.101544"
+      },
+      {
+        "key": "964_CR36",
+        "doi-asserted-by": "publisher",
+        "first-page": "211",
+        "DOI": "10.1007/s11263-015-0816-y",
+        "volume": "115",
+        "author": "O Russakovsky",
+        "year": "2015",
+        "unstructured": "Russakovsky O, Deng J, Su H, et al. ImageNet large scale visual recognition challenge. Int J Comput Vis. 2015;115:211\u201352.",
+        "journal-title": "Int J Comput Vis"
+      },
+      {
+        "key": "964_CR37",
+        "unstructured": "Tan C, Sun F, Kong T et al. A survey on deep transfer learning. In: K\u016frkov\u00e1 V, Manolopoulos Y, Hammer B, Iliadis L, Maglogiannis I, editors. Artificial Neural Networks and Machine Learning\u2014ICANN 2018. Springer."
+      },
+      {
+        "key": "964_CR38",
+        "first-page": "70",
+        "volume": "254",
+        "author": "J Krause",
+        "year": "2021",
+        "unstructured": "Krause J, Grabsch HI, Kloor M, et al. Deep learning detects genetic alterations in cancer histology generated by adversarial networks. J Pathol. 2021;254:70\u20139.",
+        "journal-title": "J Pathol"
+      },
+      {
+        "key": "964_CR39",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Zhou B, Khosla A, Lapedriza A, Oliva A, Torralba A. Learning deep features for discriminative localization. In: Proceedings of the IEEE Computer Society Conference on Computer Vision and Pattern Recognition, IEEE Computer Society: Washington, DC, USA, 2016; pp.\u00a02921\u20132929.",
+        "DOI": "10.1109/CVPR.2016.319"
+      },
+      {
+        "key": "964_CR40",
+        "doi-asserted-by": "publisher",
+        "first-page": "e0130140",
+        "DOI": "10.1371/journal.pone.0130140",
+        "volume": "10",
+        "author": "S Bach",
+        "year": "2015",
+        "unstructured": "Bach S, Binder A, Montavon G, Klauschen F, M\u00fcller KR, Samek W. On pixel-wise explanations for non-linear classifier decisions by layer-wise relevance propagation. PLoS ONE. 2015;10:e0130140.",
+        "journal-title": "PLoS ONE"
+      },
+      {
+        "key": "964_CR41",
+        "doi-asserted-by": "publisher",
+        "first-page": "24273",
+        "DOI": "10.1109/ACCESS.2021.3056516",
+        "volume": "9",
+        "author": "I Hirra",
+        "year": "2021",
+        "unstructured": "Hirra I, et al. Breast cancer classification from histopathological images using patch-based deep learning modeling. IEEE Access. 2021;9:24273\u201387.",
+        "journal-title": "IEEE Access"
+      }
+    ],
+    "container-title": "BMC Medical Imaging",
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://link.springer.com/content/pdf/10.1186/s12880-023-00964-0.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://link.springer.com/article/10.1186/s12880-023-00964-0/fulltext.html",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://link.springer.com/content/pdf/10.1186/s12880-023-00964-0.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2023,
+          1,
+          30
+        ]
+      ],
+      "date-time": "2023-01-30T06:06:38Z",
+      "timestamp": 1675058798000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://bmcmedimaging.biomedcentral.com/articles/10.1186/s12880-023-00964-0"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          1,
+          30
+        ]
+      ]
+    },
+    "references-count": 41,
+    "journal-issue": {
+      "issue": "1",
+      "published-online": {
+        "date-parts": [
+          [
+            2023,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "964"
+    ],
+    "URL": "http://dx.doi.org/10.1186/s12880-023-00964-0",
+    "relation": {},
+    "ISSN": [
+      "1471-2342"
+    ],
+    "subject": [],
+    "container-title-short": "BMC Med Imaging",
+    "published": {
+      "date-parts": [
+        [
+          2023,
+          1,
+          30
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "12 August 2022",
+        "order": 1,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "12 January 2023",
+        "order": 2,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "30 January 2023",
+        "order": 3,
+        "name": "first_online",
+        "label": "First Online",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "order": 1,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Declarations"
+        }
+      },
+      {
+        "value": "Not applicable.",
+        "order": 2,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Ethics approval and consent to participate"
+        }
+      },
+      {
+        "value": "Not applicable.",
+        "order": 3,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Consent for publication"
+        }
+      },
+      {
+        "value": "The authors declare that they have no competing interests.",
+        "order": 4,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Competing interests"
+        }
+      }
+    ],
+    "article-number": "19"
+  },
+  "10.1016/j.jpi.2024.100377": {
+    "title": [
+      "Evaluation of the precision and accuracy in the classification of breast histopathology images using the MobileNetV3 model"
+    ],
+    "author": [
+      {
+        "given": "Kenneth",
+        "family": "DeVoe",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Gary",
+        "family": "Takahashi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ebrahim",
+        "family": "Tarshizi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Allan",
+        "family": "Sacker",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Journal of Pathology Informatics"
+    ],
+    "volume": "15",
+    "issue": null,
+    "page": "100377",
+    "article-number": "100377",
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          12
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.jpi.2024.100377",
+    "URL": "https://doi.org/10.1016/j.jpi.2024.100377"
+  },
+  "10.11591/ijece.v14i5.pp6006-6015": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          6,
+          12
+        ]
+      ],
+      "date-time": "2026-06-12T16:40:56Z",
+      "timestamp": 1781282456903,
+      "version": "3.54.1"
+    },
+    "reference-count": 0,
+    "publisher": "Institute of Advanced Engineering and Science",
+    "issue": "5",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              10,
+              1
+            ]
+          ],
+          "date-time": "2024-10-01T00:00:00Z",
+          "timestamp": 1727740800000
+        },
+        "content-version": "unspecified",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by-sa/4.0"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "abstract": "<jats:p>Convolutional neural networks (CNN) which are deep learning-based methods are being currently successfully deployed and have gained much popularity in medical image analysis. CNN can handle enormous amounts of medical data which makes it possible for accurate detection and classification of breast cancer from histopathological images. In the proposed method, we have implemented transfer learning-based classification of breast cancer histopathological images using DenseNet121, DenseNet201, VGG16, VGG19, InceptionV3, and MobileNetV2 and made a performance analysis of the different models on the publicly available dataset of BreakHis. These networks were pre-trained on the ImageNet database and initialized with weights which are fine-tuned by training with input histopathological images. These models are trained with images of the BreakHis dataset with multiple image magnifications. From the comparative study of these pre-trained models on histopathology images, it is inferred that DenseNet121 achieves the highest breast cancer classification accuracy of 0.965 compared to other models and contemporary methods.</jats:p>",
+    "DOI": "10.11591/ijece.v14i5.pp6006-6015",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2024,
+          8,
+          9
+        ]
+      ],
+      "date-time": "2024-08-09T17:03:35Z",
+      "timestamp": 1723223015000
+    },
+    "page": "6006",
+    "source": "Crossref",
+    "is-referenced-by-count": 13,
+    "title": "Performance analysis of breast cancer histopathology image classification using transfer learning models",
+    "prefix": "10.11591",
+    "volume": "14",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-0199-8998",
+        "authenticated-orcid": false,
+        "given": "Meena Prakash",
+        "family": "Ramasamy",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-7094-905X",
+        "authenticated-orcid": false,
+        "given": "Thayammal",
+        "family": "Subburaj",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0806-2121",
+        "authenticated-orcid": false,
+        "given": "Valarmathi",
+        "family": "Krishnasamy",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9310-126X",
+        "authenticated-orcid": false,
+        "given": "Vimala",
+        "family": "Mannarsamy",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "4858",
+    "published-online": {
+      "date-parts": [
+        [
+          2024,
+          10,
+          1
+        ]
+      ]
+    },
+    "container-title": "International Journal of Electrical and Computer Engineering (IJECE)",
+    "original-title": [],
+    "link": [
+      {
+        "URL": "https://ijece.iaescore.com/index.php/IJECE/article/viewFile/35515/17746",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://ijece.iaescore.com/index.php/IJECE/article/viewFile/35515/17746",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2024,
+          8,
+          9
+        ]
+      ],
+      "date-time": "2024-08-09T17:05:08Z",
+      "timestamp": 1723223108000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://ijece.iaescore.com/index.php/IJECE/article/view/35515"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          10,
+          1
+        ]
+      ]
+    },
+    "references-count": 0,
+    "journal-issue": {
+      "issue": "5",
+      "published-online": {
+        "date-parts": [
+          [
+            2024,
+            10,
+            1
+          ]
+        ]
+      }
+    },
+    "URL": "http://dx.doi.org/10.11591/ijece.v14i5.pp6006-6015",
+    "relation": {},
+    "ISSN": [
+      "2722-2578",
+      "2088-8708"
+    ],
+    "subject": [],
+    "container-title-short": "IJECE",
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          10,
+          1
+        ]
+      ]
+    }
+  },
+  "10.1109/JBHI.2023.3283042": {
+    "title": [
+      "Collaborative Transfer Network for Multi-Classification of Breast Cancer Histopathological Images"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-3454-3535",
+        "authenticated-orcid": false,
+        "given": "Liangliang",
+        "family": "Liu",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "College of Information and Management Science, Henan Agricultural University, Zhengzhou, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ying",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "College of Information and Management Science, Henan Agricultural University, Zhengzhou, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Pei",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "College of Information and Management Science, Henan Agricultural University, Zhengzhou, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9769-3389",
+        "authenticated-orcid": false,
+        "given": "Hongbo",
+        "family": "Qiao",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "College of Information and Management Science, Henan Agricultural University, Zhengzhou, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1361-3888",
+        "authenticated-orcid": false,
+        "given": "Tong",
+        "family": "Sun",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "College of Information and Management Science, Henan Agricultural University, Zhengzhou, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Hui",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "College of Information and Management Science, Henan Agricultural University, Zhengzhou, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6045-3712",
+        "authenticated-orcid": false,
+        "given": "Xue",
+        "family": "Xu",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Medicine, Wuhan University of Science and Technology, Wuhan, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6628-354X",
+        "authenticated-orcid": false,
+        "given": "Hongcai",
+        "family": "Shang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Key Laboratory of Chinese Internal Medicine of MOE, Dongzhimen Hospital, Beijing University of Chinese Medicine, Beijing, China"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "IEEE Journal of Biomedical and Health Informatics"
+    ],
+    "volume": "28",
+    "issue": "1",
+    "page": "110-121",
+    "article-number": null,
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          1
+        ]
+      ]
+    },
+    "DOI": "10.1109/jbhi.2023.3283042",
+    "URL": "https://doi.org/10.1109/jbhi.2023.3283042"
+  },
+  "10.1186/s12880-024-01307-3": {
+    "title": [
+      "Spatial and geometric learning for classification of breast tumors from multi-center ultrasound images: a hybrid learning approach"
+    ],
+    "author": [
+      {
+        "given": "Jintao",
+        "family": "Ru",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zili",
+        "family": "Zhu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jialin",
+        "family": "Shi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "BMC Medical Imaging"
+    ],
+    "volume": "24",
+    "issue": "1",
+    "page": null,
+    "article-number": "133",
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          6,
+          5
+        ]
+      ]
+    },
+    "DOI": "10.1186/s12880-024-01307-3",
+    "URL": "https://doi.org/10.1186/s12880-024-01307-3"
+  },
+  "10.1016/j.iswa.2024.200367": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ],
+      "date-time": "2026-12-02T23:50:44Z",
+      "timestamp": 1796255444104,
+      "version": "4.11.3"
+    },
+    "reference-count": 50,
+    "publisher": "Elsevier BV",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              6,
+              1
+            ]
+          ],
+          "date-time": "2024-06-01T00:00:00Z",
+          "timestamp": 1717200000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              6,
+              1
+            ]
+          ],
+          "date-time": "2024-06-01T00:00:00Z",
+          "timestamp": 1717200000000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.elsevier.com/legal/tdmrep-license"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2024,
+              4,
+              4
+            ]
+          ],
+          "date-time": "2024-04-04T00:00:00Z",
+          "timestamp": 1712188800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "http://creativecommons.org/licenses/by-nc/4.0/"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "elsevier.com",
+        "sciencedirect.com"
+      ],
+      "crossmark-restriction": true
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2024,
+          6
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.iswa.2024.200367",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2024,
+          4,
+          8
+        ]
+      ],
+      "date-time": "2024-04-08T16:01:31Z",
+      "timestamp": 1712592091000
+    },
+    "page": "200367",
+    "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 14,
+    "special_numbering": "C",
+    "title": "A robust encoder decoder based weighted segmentation and dual staged feature fusion based meta classification for breast cancer utilizing ultrasound imaging",
+    "prefix": "10.1016",
+    "volume": "22",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0003-4122-0616",
+        "authenticated-orcid": false,
+        "given": "Md Hasib Al Muzdadid Haque",
+        "family": "Himel",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Pallab",
+        "family": "Chowdhury",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Md. Al Mehedi",
+        "family": "Hasan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "78",
+    "reference": [
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0010",
+        "series-title": "Proceedings of the 10th ACM international conference on bioinformatics, computational biology and health informatics",
+        "article-title": "Residual deep learning system for mass segmentation and classification in mammography",
+        "author": "Abdelhafiz",
+        "year": "2019"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0020",
+        "doi-asserted-by": "crossref",
+        "first-page": "1",
+        "DOI": "10.14569/IJACSA.2019.0100579",
+        "article-title": "Deep learning approaches for data augmentation and classification of breast masses using ultrasound images",
+        "volume": "10",
+        "author": "Al-Dhabyani",
+        "year": "2019",
+        "journal-title": "International Journal of Advanced Computer Science and Applications"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0030",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.dib.2019.104863",
+        "article-title": "Dataset of breast ultrasound images",
+        "volume": "28",
+        "author": "Al-Dhabyani",
+        "year": "2020",
+        "journal-title": "Data in Brief"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0040",
+        "doi-asserted-by": "crossref",
+        "first-page": "2654",
+        "DOI": "10.3390/diagnostics12112654",
+        "article-title": "BUViTNet: Breast ultrasound detection via vision transformers",
+        "volume": "12",
+        "author": "Ayana",
+        "year": "2022",
+        "journal-title": "Diagnostics"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0050",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.32604/cmc.2021.018461",
+        "article-title": "Breast lesions detection and classification via yolo-based fusion models",
+        "volume": "69",
+        "author": "Baccouche",
+        "year": "2021",
+        "journal-title": "Computers, Materials & Continua"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0060",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1038/s41523-021-00358-x",
+        "article-title": "Connected-UNets: A deep learning architecture for breast mass segmentation",
+        "volume": "7",
+        "author": "Baccouche",
+        "year": "2021",
+        "journal-title": "npj Breast Cancer"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0070",
+        "series-title": "2021 international telecommunications conference (ITC-Egypt)",
+        "first-page": "1",
+        "article-title": "Classification of breast ultrasound images based on convolutional neural networks-a comparative study",
+        "author": "Badawy",
+        "year": "2021"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0080",
+        "doi-asserted-by": "crossref",
+        "first-page": "388",
+        "DOI": "10.3390/bioengineering10030388",
+        "article-title": "Image translation of breast ultrasound to pseudo anatomical display by cyclegan",
+        "volume": "10",
+        "author": "Barkat",
+        "year": "2023",
+        "journal-title": "Bioengineering"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0090",
+        "doi-asserted-by": "crossref",
+        "first-page": "746",
+        "DOI": "10.1002/mp.13361",
+        "article-title": "Breast mass classification in sonography with transfer learning using a deep convolutional neural network and color conversion",
+        "volume": "46",
+        "author": "Byra",
+        "year": "2019",
+        "journal-title": "Medical Physics"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0100",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.bspc.2020.102027",
+        "article-title": "Breast mass segmentation in ultrasound with selective kernel u-net convolutional neural network",
+        "volume": "61",
+        "author": "Byra",
+        "year": "2020",
+        "journal-title": "Biomedical Signal Processing and Control"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0110",
+        "series-title": "Patch-based techniques in medical imaging: Third international workshop, Patch-MI 2017, held in conjunction with MICCAI 2017, Proceedings 3",
+        "first-page": "121",
+        "article-title": "Breast tumor detection in ultrasound images using deep learning",
+        "author": "Cao",
+        "year": "2017"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0120",
+        "series-title": "2023 IEEE international conference on bioinformatics and biomedicine (BIBM)",
+        "first-page": "4029",
+        "article-title": "Federated learning applications for breast cancer",
+        "author": "Caroprese",
+        "year": "2023"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0130",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.iswa.2022.200109",
+        "article-title": "Argumentation approaches for explainable ai in medical informatics",
+        "volume": "16",
+        "author": "Caroprese",
+        "year": "2022",
+        "journal-title": "Intelligent Systems with Applications"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0140",
+        "series-title": "Proceedings of the European conference on computer vision (ECCV)",
+        "article-title": "Encoder-decoder with atrous separable convolution for semantic image segmentation",
+        "author": "Chen",
+        "year": "2018"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0150",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compbiomed.2022.105382",
+        "article-title": "Generative adversarial networks in medical image augmentation: A review",
+        "volume": "144",
+        "author": "Chen",
+        "year": "2022",
+        "journal-title": "Computers in Biology and Medicine"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0160",
+        "doi-asserted-by": "crossref",
+        "first-page": "144",
+        "DOI": "10.1002/mp.15341",
+        "article-title": "Fmrnet: A fused network of multiple tumoral regions for breast tumor classification with ultrasound images",
+        "volume": "49",
+        "author": "Cui",
+        "year": "2022",
+        "journal-title": "Medical Physics"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0170",
+        "doi-asserted-by": "crossref",
+        "first-page": "4991",
+        "DOI": "10.1007/s00330-020-07561-7",
+        "article-title": "One step further into the blackbox: A pilot study of how to build more confidence around an ai-based decision system of breast nodule assessment in 2d ultrasound",
+        "volume": "31",
+        "author": "Dong",
+        "year": "2021",
+        "journal-title": "European Radiology"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0180",
+        "doi-asserted-by": "crossref",
+        "first-page": "124",
+        "DOI": "10.1186/s13244-022-01259-8",
+        "article-title": "Deep learning based on ultrasound images assists breast lesion diagnosis in China: A multicenter diagnostic study",
+        "volume": "13",
+        "author": "Gu",
+        "year": "2022",
+        "journal-title": "Insights into Imaging"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0190",
+        "series-title": "Proceedings of the international conference on artificial intelligence and computer vision (AICV2020)",
+        "first-page": "322",
+        "article-title": "Deep learning in breast cancer detection and classification",
+        "author": "Hamed",
+        "year": "2020"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.iswa.2024.200367_br0200",
+        "doi-asserted-by": "crossref",
+        "first-page": "59",
+        "DOI": "10.1016/j.imed.2022.07.002",
+        "article-title": "Transformers in medical image analysis",
+        "volume": "3",
+        "author": "He",
+        "year": "2023",
+        "journal-title": "Intelligent Medicine"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0210",
+        "series-title": "2019 fifth international conference on advances in biomedical engineering (ICABME)",
+        "first-page": "1",
+        "article-title": "Breast cancer classification in ultrasound images using transfer learning",
+        "author": "Hijab",
+        "year": "2019"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0220",
+        "first-page": "7283",
+        "article-title": "Mda-net: Multiscale dual attention-based network for breast lesion segmentation using ultrasound images",
+        "volume": "34",
+        "author": "Iqbal",
+        "year": "2022",
+        "journal-title": "Journal of King Saud University: Computer and Information Sciences"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0230",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.cmpb.2022.107318",
+        "article-title": "Memory-aware curriculum federated learning for breast cancer classification",
+        "volume": "229",
+        "author": "Jim\u00e9nez-S\u00e1nchez",
+        "year": "2023",
+        "journal-title": "Computer Methods and Programs in Biomedicine"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0240",
+        "doi-asserted-by": "crossref",
+        "first-page": "6762",
+        "DOI": "10.1038/s41598-023-33357-y",
+        "article-title": "A novel medical image segmentation approach by using multi-branch segmentation network based on local and global information synchronous learning",
+        "volume": "13",
+        "author": "Jin",
+        "year": "2023",
+        "journal-title": "Scientific Reports"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0250",
+        "series-title": "2019 IEEE international ultrasonics symposium (IUS)",
+        "first-page": "1470",
+        "article-title": "Simultaneous segmentation and classification of breast lesions from ultrasound images using mask r-cnn",
+        "author": "Liang",
+        "year": "2019"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0260",
+        "doi-asserted-by": "crossref",
+        "first-page": "165779",
+        "DOI": "10.1109/ACCESS.2020.3021343",
+        "article-title": "A brief survey on breast cancer diagnostic with deep learning schemes using multi-image modalities",
+        "volume": "8",
+        "author": "Mahmood",
+        "year": "2020",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0270",
+        "series-title": "2023 joint international conference on digital arts, media and technology with ECTI northern section conference on electrical, electronics, computer and telecommunications engineering (ECTI DAMT & NCON)",
+        "first-page": "209",
+        "article-title": "The art and algorithms for segmentation of ultrasound images of breast cancer using artificial life",
+        "author": "Makhanov",
+        "year": "2023"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0280",
+        "first-page": "1",
+        "article-title": "Convolutional neural network-based models for diagnosis of breast cancer",
+        "author": "Masud",
+        "year": "2020",
+        "journal-title": "Neural Computing and Applications"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0290",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1111/exsy.12713",
+        "article-title": "Breast ultrasound tumour classification: A machine learning\u2014radiomics based approach",
+        "volume": "38",
+        "author": "Mishra",
+        "year": "2021",
+        "journal-title": "Expert Systems"
+      },
+      {
+        "issue": "6",
+        "key": "10.1016/j.iswa.2024.200367_br0300",
+        "doi-asserted-by": "crossref",
+        "first-page": "1696",
+        "DOI": "10.1109/TMI.2023.3236011",
+        "article-title": "HoVer-Trans: Anatomy-Aware HoVer-Transformer for ROI-free breast cancer diagnosis in ultrasound images",
+        "volume": "42",
+        "author": "Mo",
+        "year": "2023",
+        "journal-title": "IEEE Transactions on Medical Imaging"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0310",
+        "article-title": "Computer-aided diagnosis of breast ultrasound images using ensemble learning from convolutional neural networks",
+        "volume": "190",
+        "author": "Moon",
+        "year": "2020",
+        "journal-title": "Computer Methods and Programs in Biomedicine"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0320",
+        "doi-asserted-by": "crossref",
+        "first-page": "1655",
+        "DOI": "10.1007/s10462-019-09716-5",
+        "article-title": "Deep learning-based breast cancer classification through medical imaging modalities: State of the art and research challenges",
+        "volume": "53",
+        "author": "Murtaza",
+        "year": "2020",
+        "journal-title": "Artificial Intelligence Review"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0330",
+        "doi-asserted-by": "crossref",
+        "first-page": "96283",
+        "DOI": "10.1109/ACCESS.2023.3307198",
+        "article-title": "Conditional generative adversarial network model for conversion of 2 dimensional radiographs into 3 dimensional views",
+        "volume": "11",
+        "author": "Pradhan",
+        "year": "2023",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0340",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.cmpb.2022.107031",
+        "article-title": "Kub-unet: Segmentation of organs of urinary system from a kub x-ray image",
+        "volume": "224",
+        "author": "Rani",
+        "year": "2022",
+        "journal-title": "Computer Methods and Programs in Biomedicine"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0350",
+        "doi-asserted-by": "crossref",
+        "first-page": "172",
+        "DOI": "10.1016/j.patcog.2018.01.032",
+        "article-title": "Automatic initialization of active contours and level set method in ultrasound images of breast abnormalities",
+        "volume": "79",
+        "author": "Rodtook",
+        "year": "2018",
+        "journal-title": "Pattern Recognition"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0360",
+        "series-title": "Healthcare, MDPI",
+        "first-page": "2262",
+        "article-title": "Estan: Enhanced small tumor-aware network for breast ultrasound image segmentation",
+        "author": "Shareef",
+        "year": "2022"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0370",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.compmedimag.2020.101829",
+        "article-title": "Classification of malignant tumors in breast ultrasound using a pretrained deep residual network model and support vector machine",
+        "volume": "87",
+        "author": "Shia",
+        "year": "2021",
+        "journal-title": "Computerized Medical Imaging and Graphics"
+      },
+      {
+        "issue": "1",
+        "key": "10.1016/j.iswa.2024.200367_br0380",
+        "first-page": "12",
+        "article-title": "Cancer statistics, 2024",
+        "volume": "74",
+        "author": "Siegel",
+        "year": "2024",
+        "journal-title": "CA: A Cancer Journal for Clinicians"
+      },
+      {
+        "issue": "5",
+        "key": "10.1016/j.iswa.2024.200367_br0390",
+        "doi-asserted-by": "crossref",
+        "first-page": "3223",
+        "DOI": "10.1002/mp.16287",
+        "article-title": "BUS-Set: A benchmark for quantitative evaluation of breast ultrasound segmentation networks with public datasets",
+        "volume": "50",
+        "author": "Thomas",
+        "year": "2023",
+        "journal-title": "Medical Physics"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0400",
+        "series-title": "2021 IEEE international conference on bioinformatics and biomedicine (BIBM)",
+        "first-page": "3116",
+        "article-title": "Artificial intelligence approaches on ultrasound for breast cancer diagnosis",
+        "author": "Vocaturo",
+        "year": "2021"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0410",
+        "doi-asserted-by": "crossref",
+        "first-page": "1119",
+        "DOI": "10.1016/j.ultrasmedbio.2020.01.001",
+        "article-title": "Breast cancer classification in automated breast ultrasound using multiview convolutional neural network with transfer learning",
+        "volume": "46",
+        "author": "Wang",
+        "year": "2020",
+        "journal-title": "Ultrasound in Medicine & Biology"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0420",
+        "series-title": "2022 IEEE 19th international symposium on biomedical imaging (ISBI)",
+        "first-page": "1",
+        "article-title": "Multi-task learning with context-oriented self-attention for breast ultrasound image classification and segmentation",
+        "author": "Xu",
+        "year": "2022"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0430",
+        "doi-asserted-by": "crossref",
+        "first-page": "5377",
+        "DOI": "10.1109/ACCESS.2023.3236693",
+        "article-title": "A regional-attentive multi-task learning framework for breast ultrasound image segmentation and classification",
+        "volume": "11",
+        "author": "Xu",
+        "year": "2023",
+        "journal-title": "IEEE Access"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0440",
+        "doi-asserted-by": "crossref",
+        "first-page": "1218",
+        "DOI": "10.1109/JBHI.2017.2731873",
+        "article-title": "Automated breast ultrasound lesions detection using convolutional neural networks",
+        "volume": "22",
+        "author": "Yap",
+        "year": "2017",
+        "journal-title": "IEEE Journal of Biomedical and Health Informatics"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0450",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1088/1361-6560/ab7e7d",
+        "article-title": "Birads features-oriented semi-supervised deep learning for breast ultrasound computer-aided diagnosis",
+        "volume": "65",
+        "author": "Zhang",
+        "year": "2020",
+        "journal-title": "Physics in Medicine and Biology"
+      },
+      {
+        "issue": "13",
+        "key": "10.1016/j.iswa.2024.200367_br0460",
+        "doi-asserted-by": "crossref",
+        "first-page": "3789",
+        "DOI": "10.1049/ipr2.12897",
+        "article-title": "SaTransformer: Semantic-aware transformer for breast cancer classification and segmentation",
+        "volume": "17",
+        "author": "Zhang",
+        "year": "2023",
+        "journal-title": "IET Image Processing"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0470",
+        "doi-asserted-by": "crossref",
+        "first-page": "62",
+        "DOI": "10.1177/01617346231162925",
+        "article-title": "Boundary-oriented network for automatic breast tumor segmentation in ultrasound images",
+        "volume": "45",
+        "author": "Zhang",
+        "year": "2023",
+        "journal-title": "Ultrasonic Imaging"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0480",
+        "series-title": "Multimodal image exploitation and learning 2022",
+        "first-page": "65",
+        "article-title": "Fully convolutional network for breast lesion segmentation in ultrasound image: Towards false positive reduction",
+        "author": "Zhang",
+        "year": "2022"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0490",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.bspc.2022.104567",
+        "article-title": "A new two-stream network based on feature separation and complementation for ultrasound image segmentation",
+        "volume": "82",
+        "author": "Zhu",
+        "year": "2023",
+        "journal-title": "Biomedical Signal Processing and Control"
+      },
+      {
+        "key": "10.1016/j.iswa.2024.200367_br0500",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1016/j.cmpb.2021.106221",
+        "article-title": "Breast ultrasound tumor image classification using image decomposition and fusion based on adaptive multi-model spatial feature fusion",
+        "volume": "208",
+        "author": "Zhuang",
+        "year": "2021",
+        "journal-title": "Computer Methods and Programs in Biomedicine"
+      }
+    ],
+    "container-title": "Intelligent Systems with Applications",
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2667305324000437?httpAccept=text/xml",
+        "content-type": "text/xml",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://api.elsevier.com/content/article/PII:S2667305324000437?httpAccept=text/plain",
+        "content-type": "text/plain",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2024,
+          6,
+          17
+        ]
+      ],
+      "date-time": "2024-06-17T03:04:19Z",
+      "timestamp": 1718593459000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2667305324000437"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          6
+        ]
+      ]
+    },
+    "references-count": 50,
+    "alternative-id": [
+      "S2667305324000437"
+    ],
+    "URL": "http://dx.doi.org/10.1016/j.iswa.2024.200367",
+    "relation": {},
+    "ISSN": [
+      "2667-3053"
+    ],
+    "subject": [],
+    "container-title-short": "Intelligent Systems with Applications",
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          6
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "Elsevier",
+        "name": "publisher",
+        "label": "This article is maintained by"
+      },
+      {
+        "value": "A robust encoder decoder based weighted segmentation and dual staged feature fusion based meta classification for breast cancer utilizing ultrasound imaging",
+        "name": "articletitle",
+        "label": "Article Title"
+      },
+      {
+        "value": "Intelligent Systems with Applications",
+        "name": "journaltitle",
+        "label": "Journal Title"
+      },
+      {
+        "value": "https://doi.org/10.1016/j.iswa.2024.200367",
+        "name": "articlelink",
+        "label": "CrossRef DOI link to publisher maintained version"
+      },
+      {
+        "value": "article",
+        "name": "content_type",
+        "label": "Content Type"
+      },
+      {
+        "value": "\u00a9 2024 The Author(s). Published by Elsevier Ltd.",
+        "name": "copyright",
+        "label": "Copyright"
+      }
+    ],
+    "article-number": "200367"
+  },
+  "10.1097/MD.0000000000042242": {
+    "title": [
+      "Mammogram mastery: Breast cancer image classification using an ensemble of deep learning with explainable artificial intelligence"
+    ],
+    "author": [
+      {
+        "given": "Proloy",
+        "family": "Kumar Mondal",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Discipline of Electronics and Communication Engineering, University of Khulna, Khulna, Bangladesh"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "given": "Md. Khurshid",
+        "family": "Jahan",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Department of Electrical and Computer Engineering, North South University, Dhaka, Bangladesh"
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3363-390X",
+        "authenticated-orcid": false,
+        "given": "Haewon",
+        "family": "Byeon",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Worker\u2019s Care and Digital Health Lab, Department of Future Technology, Korea University of Technology and Education, Cheonan, South Korea."
+          }
+        ],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Medicine"
+    ],
+    "volume": "104",
+    "issue": "22",
+    "page": "e42242",
+    "article-number": null,
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          5,
+          30
+        ]
+      ]
+    },
+    "DOI": "10.1097/md.0000000000042242",
+    "URL": "https://doi.org/10.1097/md.0000000000042242"
+  },
+  "10.1016/j.acra.2025.05.007": {
+    "title": [
+      "Improving Breast Cancer Diagnosis in Ultrasound Images Using Deep Learning with Feature Fusion and Attention Mechanism"
+    ],
+    "author": [
+      {
+        "given": "Sohaib",
+        "family": "Asif",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yuqi",
+        "family": "Yan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Bojian",
+        "family": "Feng",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Meiling",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yuxin",
+        "family": "Zheng",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tian",
+        "family": "Jiang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ruyi",
+        "family": "Fu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jincao",
+        "family": "Yao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lujiao",
+        "family": "Lv",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mei",
+        "family": "Song",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lin",
+        "family": "Sui",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zheng",
+        "family": "Yin",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Vicky Yang",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0583-240X",
+        "authenticated-orcid": false,
+        "given": "Dong",
+        "family": "Xu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Academic Radiology"
+    ],
+    "volume": "32",
+    "issue": "9",
+    "page": "4997-5009",
+    "article-number": null,
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          9
+        ]
+      ]
+    },
+    "DOI": "10.1016/j.acra.2025.05.007",
+    "URL": "https://doi.org/10.1016/j.acra.2025.05.007"
+  },
+  "10.1038/s41598-025-97718-5": {
+    "title": [
+      "An explainable AI-driven deep neural network for accurate breast cancer detection from histopathological and ultrasound images"
+    ],
+    "author": [
+      {
+        "given": "Md. Romzan",
+        "family": "Alom",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Fahmid Al",
+        "family": "Farid",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Muhammad Aminur",
+        "family": "Rahaman",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Anichur",
+        "family": "Rahman",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Tanoy",
+        "family": "Debnath",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Abu Saleh Musa",
+        "family": "Miah",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sarina",
+        "family": "Mansor",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Scientific Reports"
+    ],
+    "volume": "15",
+    "issue": "1",
+    "page": null,
+    "article-number": "17531",
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          5,
+          20
+        ]
+      ]
+    },
+    "DOI": "10.1038/s41598-025-97718-5",
+    "URL": "https://doi.org/10.1038/s41598-025-97718-5"
+  },
+  "10.1038/s41598-024-74316-5": {
+    "title": [
+      "Role of inter- and extra-lesion tissue, transfer learning, and fine-tuning in the robust classification of breast lesions"
+    ],
+    "author": [
+      {
+        "given": "Iulia-Nela Anghelache",
+        "family": "Nastase",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Simona",
+        "family": "Moldovanu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Keka C.",
+        "family": "Biswas",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Luminita",
+        "family": "Moraru",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "container-title": [
+      "Scientific Reports"
+    ],
+    "volume": "14",
+    "issue": "1",
+    "page": null,
+    "article-number": "22754",
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          10,
+          1
+        ]
+      ]
+    },
+    "DOI": "10.1038/s41598-024-74316-5",
+    "URL": "https://doi.org/10.1038/s41598-024-74316-5"
+  }
+}

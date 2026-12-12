@@ -1,0 +1,32 @@
+{
+  "status": "complete",
+  "selection": {
+    "ranking": [
+      "DenseNet121",
+      "ColourTexture",
+      "MobileNetV3Small"
+    ],
+    "champion": "DenseNet121",
+    "challenger": "ColourTexture",
+    "registry": "BreaKHis_Binary",
+    "versions": {
+      "ColourTexture": 1,
+      "DenseNet121": 2,
+      "MobileNetV3Small": 3
+    },
+    "selection_basis": "validation macro-F1, tie by preset family order",
+    "threshold": 0.5,
+    "selected_C": {
+      "ColourTexture": 0.01,
+      "DenseNet121": 0.01,
+      "MobileNetV3Small": 1.0
+    },
+    "val_macro_f1": {
+      "ColourTexture": 0.720779911651281,
+      "DenseNet121": 0.8426790685902303,
+      "MobileNetV3Small": 0.5644451138388935
+    }
+  },
+  "images": 1182,
+  "evaluations_per_finalist": 1
+}

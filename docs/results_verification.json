@@ -1,0 +1,15 @@
+{
+  "split_group_cross_split_groups": 0,
+  "patient_group_cross_split_groups": 0,
+  "sha256_cross_split_groups": 0,
+  "pixel_sha256_cross_split_groups": 0,
+  "unique_manifest_rows": true,
+  "test_row_ids_match": true,
+  "prediction_labels_match_manifest": true,
+  "duplicate_pixel_copies": 125,
+  "metrics_recomputed_match": true,
+  "always_malignant_reference": {
+    "accuracy": 0.8443316412859561,
+    "macro_f1": 0.4577981651376147
+  }
+}

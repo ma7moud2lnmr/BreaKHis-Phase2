@@ -1,0 +1,9 @@
+{
+  "reviewer_names": "Post-run computational and visual assessment for the project report; no clinical expert review",
+  "correct_case_observations": "The displayed correct benign case has p(malignant)=0.4699, near the 0.5 threshold. The correct malignant case has p(malignant)=0.9547. The coarse overlays cover broad tissue and background regions and do not identify individual diagnostic cells.",
+  "misclassified_case_observations": "The displayed benign error has p(malignant)=0.9959, a confident false positive. The displayed malignant error has p(malignant)=0.4230. Low benign recall and these errors limit reliance on overall accuracy.",
+  "border_stain_or_marker_shortcut_evidence": "Border absolute-attribution mass is 0.4017 versus border area 0.4375, so this statistic does not demonstrate excess border reliance. The maps cover tissue and pale background. No marker shortcut or diagnostic morphology has been established, and other shortcuts cannot be excluded.",
+  "stability_and_randomization_interpretation": "Seed correlation is 0.7931 and randomized-head correlation is -0.5788, indicating partial stability and model sensitivity. Median held-out surrogate R-squared is only 0.0757; four of fourteen cases are negative. These checks do not establish faithful explanations.",
+  "limitations": "No pathologist validation or tissue masks; sixteen grid superpixels and gray occlusions; all selected cases are 100x. LIME maps are exploratory and do not prove correctness.",
+  "provenance": "Written after the run from supplied outputs. Training, validation selection, final predictions and original experiment records were not changed."
+}

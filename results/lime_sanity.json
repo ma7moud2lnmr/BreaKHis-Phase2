@@ -1,0 +1,13 @@
+{
+  "stability_pearson": 0.793102109960644,
+  "randomized_head_pearson": -0.5787786571434632,
+  "original_holdout_r2": 0.08176283322392863,
+  "new_seed_holdout_r2": 0.24698656304295152,
+  "random_head_holdout_r2": -0.06705343841894562,
+  "num_perturbations": 256,
+  "superpixels": 16,
+  "interpretation": "High stability and a substantial change after randomization are desirable; this is one sample and does not guarantee faithfulness.",
+  "domain_review": "No pathologist review or tissue masks supplied. Cannot confirm that highlighted regions are diagnostic.",
+  "global_border_abs_mass_fraction": 0.40169242693062923,
+  "border_area_fraction": 0.4375
+}
